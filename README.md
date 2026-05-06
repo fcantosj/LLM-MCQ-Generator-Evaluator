@@ -59,7 +59,7 @@ pip install -r requirements.txt
 ### 2. Configure environment
 
 ```bash
-cp .env.example .env
+create .env
 # Edit .env with your API keys and Ollama URL
 ```
 
@@ -131,16 +131,3 @@ data/
 | `mix` | Combines Bloom cognitive framing with semantic distractor design |
 
 ---
-
-## Citation
-
-If you use this code, please cite:
-
-```bibtex
-@article{,
-  title   = {},
-  author  = {},
-  journal = {},
-  year    = {2025}
-}
-```
