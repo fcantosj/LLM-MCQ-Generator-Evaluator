@@ -1,0 +1,93 @@
+[
+  {
+    "question": "¿En qué año nació Vincent Van Gogh?",
+    "correct_answer": "1853",
+    "answer2": "1840",
+    "answer3": "1865",
+    "answer4": "1900"
+  },
+  {
+    "question": "¿Cuál es su obra más famosa relacionada con la noche?",
+    "correct_answer": "La noche estrellada",
+    "answer2": "El café de noche",
+    "answer3": "La rendición de Breda",
+    "answer4": "El dormitorio"
+  },
+  {
+    "question": "¿A qué movimiento artístico perteneció Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Barroco"
+  },
+  {
+    "question": "¿En qué ciudad murió Vincent Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "París",
+    "answer3": "Amsterdam",
+    "answer4": "Londres"
+  },
+  {
+    "question": "¿En qué país nació Vincent van Gogh?",
+    "correct_answer": "Bélgica",
+    "answer2": "Países Bajos",
+    "answer3": "Francia",
+    "answer4": "Alemania"
+  },
+  {
+    "question": "¿Qué fue su ocupación antes de dedicarse a la pintura?",
+    "correct_answer": "Pastor",
+    "answer2": "Maestro de escuela",
+    "answer3": "Arquitecto",
+    "answer4": "Abogado"
+  },
+  {
+    "question": "¿Cuál es el nombre del amigo de Van Gogh que se suicidó?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Claude Monet",
+    "answer3": "Pierre-Auguste Renoir",
+    "answer4": "Émile Bernard"
+  },
+  {
+    "question": "¿Qué ciudad fue la última residencia de Van Gogh antes de su muerte?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "París",
+    "answer3": "Amsterdam",
+    "answer4": "Londres"
+  },
+  {
+    "question": "¿Dónde se encuentra el museo más grande del mundo con obras de Van Gogh?",
+    "correct_answer": "París",
+    "answer2": "Amsterdam",
+    "answer3": "Londres",
+    "answer4": "Nueva York"
+  },
+  {
+    "question": "¿Qué enfermedad padeció Van Gogh durante gran parte de su vida?",
+    "correct_answer": "Depresión y epilepsia",
+    "answer2": "Tuberculosis",
+    "answer3": "Enfermedad del corazón",
+    "answer4": "Cáncer"
+  },
+  {
+    "question": "¿Qué paisaje pintó Van Gogh en muchas de sus obras?",
+    "correct_answer": "Los campos de flores",
+    "answer2": "Las montañas",
+    "answer3": "El mar",
+    "answer4": "La ciudad"
+  },
+  {
+    "question": "¿Dónde se encuentra la tumba de Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Arles",
+    "answer3": "Londres",
+    "answer4": "Amsterdam"
+  },
+  {
+    "question": "¿Cuál de las siguientes fechas es incorrecta para una exhibición importante de su obra?",
+    "correct_answer": "1975",
+    "answer2": "1980",
+    "answer3": "1995",
+    "answer4": "2001"
+  }
+]

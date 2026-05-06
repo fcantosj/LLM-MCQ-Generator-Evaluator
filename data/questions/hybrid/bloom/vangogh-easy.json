@@ -1,0 +1,135 @@
+[
+  {
+    "question": "¿En qué año nació Vincent van Gogh?",
+    "correct_answer": "1853",
+    "answer2": "1840",
+    "answer3": "1865",
+    "answer4": "1900"
+  },
+  {
+    "question": "¿Cuál es la ciudad donde Van Gogh pintó 'Almond Blossom'?",
+    "correct_answer": "Amsterdam",
+    "answer2": "París",
+    "answer3": "Londres",
+    "answer4": "Nueva York"
+  },
+  {
+    "question": "¿Cuál fue el nombre del lugar donde Van Gogh se refugió para recuperarse?",
+    "correct_answer": "San Remy de Provence",
+    "answer2": "Auvers-sur-Oise",
+    "answer3": "Arles",
+    "answer4": "Lyon"
+  },
+  {
+    "question": "¿Cuál es la técnica que Van Gogh utilizó en muchas de sus obras?",
+    "correct_answer": "Pincelada gruesa",
+    "answer2": "Acuarela",
+    "answer3": "Grafito",
+    "answer4": "Técnica mixta"
+  },
+  {
+    "question": "¿Cuál es la obra más famosa de Van Gogh que representa una casa?",
+    "correct_answer": "La Casa Amarilla",
+    "answer2": "La Catedral",
+    "answer3": "El Jardín de las Palomas",
+    "answer4": "El Lugar del Arco"
+  },
+  {
+    "question": "¿A qué movimiento artístico perteneció Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Expresionismo"
+  },
+  {
+    "question": "¿Cuál fue el lugar donde Van Gogh recibió su primer entrenamiento como artista?",
+    "correct_answer": "La Academia de Arte de La Haya",
+    "answer2": "El Colegio de Arte de Ámsterdam",
+    "answer3": "La Escuela de Arte de Londres",
+    "answer4": "El Instituto de Arte de París"
+  },
+  {
+    "question": "¿Quién fue el amigo de Van Gogh que se suicidó después de ayudarlo?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Eugène Boch",
+    "answer3": "Émile Bernard",
+    "answer4": "Gustave Geffroy"
+  },
+  {
+    "question": "¿Qué obra de arte es conocida por su vista del monte Saint-Victoire?",
+    "correct_answer": "La Montaña Pelada",
+    "answer2": "El Almendro en flor",
+    "answer3": "La noche estrellada",
+    "answer4": "No se menciona"
+  },
+  {
+    "question": "¿Cuál es el nombre del libro escrito por Naifeh y Smith sobre la vida de Van Gogh?",
+    "correct_answer": "Van Gogh: The Life",
+    "answer2": "The Art of Vincent van Gogh",
+    "answer3": "Vincent in Arles",
+    "answer4": "La tristesse durera toujours"
+  },
+  {
+    "question": "¿Cuál es el nombre del amigo de Van Gogh que lo apoyó en su arte?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Emile Bernard",
+    "answer3": "Georges Seurat",
+    "answer4": "Pablo Picasso"
+  },
+  {
+    "question": "¿En qué región se encuentra la ciudad donde Van Gogh murió?",
+    "correct_answer": "Isla de Francia",
+    "answer2": "Región de Provenza-Alpes-Costa Azul",
+    "answer3": "Región de Borgoña-Franco Condado",
+    "answer4": "Región de Nueva Aquitania"
+  },
+  {
+    "question": "¿Cuál es el título de su obra más famosa, 'La noche estrellada'?",
+    "correct_answer": "No",
+    "answer2": "Sí",
+    "answer3": "Quizás",
+    "answer4": "No estoy seguro"
+  },
+  {
+    "question": "¿Qué enfermedad sufrió durante su vida?",
+    "correct_answer": "Epilpesia",
+    "answer2": "Esquizofrenia",
+    "answer3": "Depresión",
+    "answer4": "Síndrome de Asperger"
+  },
+  {
+    "question": "¿Dónde está enterrado Vincent Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Saint-Rémy",
+    "answer3": "Arles",
+    "answer4": "No se sabe"
+  },
+  {
+    "question": "¿Cuál fue el nombre de la enfermedad que sufría Van Gogh?",
+    "correct_answer": "Trastorno bipolar",
+    "answer2": "Esquizofrenia",
+    "answer3": "Depresión",
+    "answer4": "Anorexia nerviosa"
+  },
+  {
+    "question": "¿Cuántas obras de Van Gogh se encuentran en el Museo Kröller-Müller?",
+    "correct_answer": "1.200 obras",
+    "answer2": "800 obras",
+    "answer3": "900 obras",
+    "answer4": "600 obras"
+  },
+  {
+    "question": "¿En qué lugar se encuentra el Parque Nacional Vincent van Gogh?",
+    "correct_answer": "Países Bajos",
+    "answer2": "Francia",
+    "answer3": "Bélgica",
+    "answer4": "Alemania"
+  },
+  {
+    "question": "¿Cuál es el nombre del museo que alberga una gran colección de obras de Van Gogh?",
+    "correct_answer": "Museo Vincent van Gogh en París",
+    "answer2": "Museo Kröller-Müller en Otterlo",
+    "answer3": "Museo Van Gogh en Amsterdam",
+    "answer4": "Museo Nacional de Arte Moderno en París"
+  }
+]

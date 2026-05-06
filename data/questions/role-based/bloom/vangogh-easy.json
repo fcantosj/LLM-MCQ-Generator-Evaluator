@@ -1,0 +1,107 @@
+[
+  {
+    "question": "¿Cuál fue el año en que nació Vincent van Gogh?",
+    "correct_answer": "Diciembre de 1853",
+    "answer2": "1860",
+    "answer3": "1875",
+    "answer4": "1888"
+  },
+  {
+    "question": "¿Dónde vivió Vincent van Gogh durante un período de su vida, donde produjo muchas de sus obras más famosas?",
+    "correct_answer": "Arles",
+    "answer2": "París",
+    "answer3": "Nuenen",
+    "answer4": "Auvers-sur-Oise"
+  },
+  {
+    "question": "¿Cuál es el nombre del museo en Ámsterdam que tiene la mayor colección de obras de Vincent van Gogh?",
+    "correct_answer": "Museo Van Gogh",
+    "answer2": "Rijksmuseum",
+    "answer3": "Stedelijk Museum",
+    "answer4": "Van Gogh National Park"
+  },
+  {
+    "question": "¿Dónde se encuentra el Van Gogh National Park?",
+    "correct_answer": "Holanda (Países Bajos)",
+    "answer2": "Francia",
+    "answer3": "Bélgica",
+    "answer4": "Alemania"
+  },
+  {
+    "question": "¿Cuál fue el título del famoso cuadro que pintó van Gogh en 1888, representando una serie de flores amarillas?",
+    "correct_answer": "Solteras",
+    "answer2": "Café nocturno",
+    "answer3": "Girasoles",
+    "answer4": "Almond blossoms"
+  },
+  {
+    "question": "¿Dónde se ubicaba la casa amarilla de Van Gogh?",
+    "correct_answer": "Arles, Francia",
+    "answer2": "Saint-Rémy, Francia",
+    "answer3": "Auvers-sur-Oise, Francia",
+    "answer4": "París, Francia"
+  },
+  {
+    "question": "¿Cuál fue el nombre de la casa en Arlés donde vivió Vincent van Gogh?",
+    "correct_answer": "La Casa Amarilla",
+    "answer2": "El Jardín de los Olivos",
+    "answer3": "La Iglesia de San Paulo",
+    "answer4": "El Teatro Municipal"
+  },
+  {
+    "question": "¿Qué estilo artístico se destacó en la obra de Vincent van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Expresionismo",
+    "answer4": "Realismo"
+  },
+  {
+    "question": "¿En qué año comenzó a trabajar en su famoso cuadro 'La casa amarilla'?",
+    "correct_answer": "1888",
+    "answer2": "1887",
+    "answer3": "1889",
+    "answer4": "1890"
+  },
+  {
+    "question": "¿Cuál fue el motivo principal de la hospitalización de Van Gogh en Saint-Rémy?",
+    "correct_answer": "Su enfermedad mental, incluida una posible esquizofrenia",
+    "answer2": "Una lesión en la cabeza",
+    "answer3": "Un accidente laboral",
+    "answer4": "Un problema de visión"
+  },
+  {
+    "question": "¿Qué país tiene un parque nacional dedicado a la vida y obra del artista Vincent van Gogh?",
+    "correct_answer": "Holanda",
+    "answer2": "Francia",
+    "answer3": "Belgica",
+    "answer4": "Alemania"
+  },
+  {
+    "question": "¿Quién es el artista conocido por sus obras como 'La noche estrellada' y 'El girasol'?",
+    "correct_answer": "Vincent van Gogh",
+    "answer2": "Pablo Picasso",
+    "answer3": "Salvador Dalí",
+    "answer4": "Claude Monet"
+  },
+  {
+    "question": "¿Cuál es el título de la obra de arte que muestra una casa amarilla en Arlés?",
+    "correct_answer": "La Casa Amarilla",
+    "answer2": "La noche estrellada",
+    "answer3": "El girasol",
+    "answer4": "El café nocturno"
+  },
+  {
+    "question": "¿Qué fue su primer trabajo como artista?",
+    "correct_answer": "Pintor de cuadros en una tienda de arte",
+    "answer2": "Profesor de escuela",
+    "answer3": "Cocinero en un restaurante",
+    "answer4": "Jugador de fútbol profesional"
+  },
+  {
+    "question": "¿Cuál es el título de la obra más famosa de Van Gogh que se puede encontrar en el Museo Van Gogh?",
+    "correct_answer": "La Casa Amarilla",
+    "answer2": "Las flores amarillas",
+    "answer3": "El campo de trigo",
+    "answer4": "Nueva York"
+  }
+]

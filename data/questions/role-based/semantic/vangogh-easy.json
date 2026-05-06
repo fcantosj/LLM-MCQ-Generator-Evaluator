@@ -1,0 +1,86 @@
+[
+  {
+    "question": "¿Dónde nació Vincent van Gogh?",
+    "correct_answer": "Groot-Zundert, Países Bajos",
+    "answer2": "Amsterdam, Países Bajos",
+    "answer3": "París, Francia",
+    "answer4": "Londres, Reino Unido"
+  },
+  {
+    "question": "¿Cuál fue el nombre del museo que se dedica al arte de Van Gogh en Ámsterdam?",
+    "correct_answer": "Van Gogh Museum",
+    "answer2": "Rijksmuseum",
+    "answer3": "Stedelijk Museum",
+    "answer4": "EYE Film Museum"
+  },
+  {
+    "question": "¿Dónde se encuentra la ciudad de Auvers-sur-Oise, donde Van Gogh vivió sus últimos meses?",
+    "correct_answer": "Francia",
+    "answer2": "Bélgica",
+    "answer3": "Países Bajos",
+    "answer4": "Reino Unido"
+  },
+  {
+    "question": "¿Qué fue lo que le inspiró a Van Gogh para crear sus paisajes y retratos?",
+    "correct_answer": "La naturaleza y la humanidad",
+    "answer2": "La religión y la política",
+    "answer3": "La historia y el arte clásico",
+    "answer4": "La ciencia y la tecnología"
+  },
+  {
+    "question": "¿Qué enfermedad sufrió Van Gogh durante gran parte de su vida?",
+    "correct_answer": "Depresión y ansiedad",
+    "answer2": "Artritis reumatoide",
+    "answer3": "Tuberculosis",
+    "answer4": "Cáncer"
+  },
+  {
+    "question": "¿En qué año falleció Vincent van Gogh?",
+    "correct_answer": "1890",
+    "answer2": "1889",
+    "answer3": "1891",
+    "answer4": "1900"
+  },
+  {
+    "question": "¿Cuál fue el nombre de la primera esposa de Van Gogh?",
+    "correct_answer": "Sien Hoornik",
+    "answer2": "Kee Vos-Stricker",
+    "answer3": "Margot Begemann",
+    "answer4": "Jo Bonger"
+  },
+  {
+    "question": "¿Qué estilo artístico se identificó con Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Expresionismo",
+    "answer4": "Realismo"
+  },
+  {
+    "question": "¿Qué era su profesión antes de convertirse en artista?",
+    "correct_answer": "Pastor protestante",
+    "answer2": "Maestro de escuela",
+    "answer3": "Doctor",
+    "answer4": "Abogado"
+  },
+  {
+    "question": "¿Dónde está enterrado Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise, Francia",
+    "answer2": "Saint-Rémy-de-Provence, Francia",
+    "answer3": "Groot-Zundert, Países Bajos",
+    "answer4": "Arleux-en-Ponthiu, Francia"
+  },
+  {
+    "question": "¿Qué fue el nombre de la casa que vivió en Arlés?",
+    "correct_answer": "La casa amarilla",
+    "answer2": "El nido del cuco",
+    "answer3": "La casona azul",
+    "answer4": "La mansión verde"
+  },
+  {
+    "question": "¿Cuándo murió?",
+    "correct_answer": "29 de julio de 1890",
+    "answer2": "15 de febrero de 1889",
+    "answer3": "25 de noviembre de 1895",
+    "answer4": "12 de enero de 1900"
+  }
+]

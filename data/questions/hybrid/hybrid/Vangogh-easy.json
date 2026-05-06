@@ -1,0 +1,114 @@
+[
+  {
+    "question": "¿En qué ciudad murió Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "París",
+    "answer3": "Londres",
+    "answer4": "Roma"
+  },
+  {
+    "question": "¿Cuál es el título de la obra más conocida de Van Gogh?",
+    "correct_answer": "La noche estrellada",
+    "answer2": "El jardín de los tarros de flores",
+    "answer3": "Las sirenas del Mar Mediterráneo",
+    "answer4": "La muerte del soldado"
+  },
+  {
+    "question": "¿Cuántos años vivió Van Gogh antes de morir?",
+    "correct_answer": "37",
+    "answer2": "45",
+    "answer3": "55",
+    "answer4": "65"
+  },
+  {
+    "question": "¿Cuál es el estilo artístico en el que se centró la obra de Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Surrealismo"
+  },
+  {
+    "question": "¿En qué ciudad se encontraba la clínica donde se trataba a Van Gogh?",
+    "correct_answer": "Saint-Rémy",
+    "answer2": "Arles",
+    "answer3": "Auvers-sur-Oise",
+    "answer4": "Lyon"
+  },
+  {
+    "question": "¿Qué trastorno psicológico padeció Van Gogh durante su vida?",
+    "correct_answer": "Trastorno bipolar",
+    "answer2": "Esquizofrenia",
+    "answer3": "Depresión",
+    "answer4": "Ansiedad"
+  },
+  {
+    "question": "¿Cuántas semanas estuvo en la clínica de Saint-Rémy?",
+    "correct_answer": "9 meses",
+    "answer2": "1 año",
+    "answer3": "2 años",
+    "answer4": "5 años"
+  },
+  {
+    "question": "¿Quién escribió un libro sobre la vida de Van Gogh?",
+    "correct_answer": "Steven W. Naifeh y Gregory White Smith",
+    "answer2": "Ronald Pickvance",
+    "answer3": "Isabella H. Perry",
+    "answer4": "Alfred Nemeczek"
+  },
+  {
+    "question": "¿En qué año se publicó el libro de Steven W. Naifeh y Gregory White Smith sobre la vida de Van Gogh?",
+    "correct_answer": "2011",
+    "answer2": "2005",
+    "answer3": "1999",
+    "answer4": "1974"
+  },
+  {
+    "question": "¿Qué fue su profesión?",
+    "correct_answer": "artista",
+    "answer2": "médico",
+    "answer3": "abogado",
+    "answer4": "farmacéutico"
+  },
+  {
+    "question": "¿Cuál es el nombre del libro escrito por Steven Naifeh y Gregory White Smith sobre Van Gogh?",
+    "correct_answer": "Van Gogh: The Life",
+    "answer2": "Vida de un pintor",
+    "answer3": "El arte de Van Gogh",
+    "answer4": "La verdadera historia de la vida de Van Gogh"
+  },
+  {
+    "question": "¿Dónde se exponen algunas de sus obras?",
+    "correct_answer": "Museo Van Gogh en París",
+    "answer2": "Museo Metropolitano de Arte en Nueva York",
+    "answer3": "Villa de Saint-Rémy",
+    "answer4": "Rijksmuseum en Ámsterdam"
+  },
+  {
+    "question": "¿A qué estilo artístico se refiere el movimiento postimpresionista?",
+    "correct_answer": "Expresionismo y Fauvismo",
+    "answer2": "Cubismo y Surrealismo",
+    "answer3": "Impresionismo y Modernismo",
+    "answer4": "Racionalismo y Barroco"
+  },
+  {
+    "question": "¿A quién se le atribuye la afirmación 'La misère ne finira jamais'?",
+    "correct_answer": "François-Bernard Michel",
+    "answer2": "Étienne Gilson",
+    "answer3": "André Malraux",
+    "answer4": "Jean-Paul Sartre"
+  },
+  {
+    "question": "¿Qué institución publicó el artículo 'Vincent van Gogh's illness: a case record' en 1947?",
+    "correct_answer": "Bulletin of the History of Medicine",
+    "answer2": "The Lancet",
+    "answer3": "The Journal of the American Medical Association",
+    "answer4": "The New England Journal of Medicine"
+  },
+  {
+    "question": "¿En qué año murió el hermano de Van Gogh?",
+    "correct_answer": "1889",
+    "answer2": "1890",
+    "answer3": "1855",
+    "answer4": "1905"
+  }
+]

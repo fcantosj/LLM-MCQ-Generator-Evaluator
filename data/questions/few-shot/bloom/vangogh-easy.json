@@ -1,0 +1,114 @@
+[
+  {
+    "question": "¿En qué año nació Van Gogh?",
+    "correct_answer": "1853",
+    "answer2": "1840",
+    "answer3": "1865",
+    "answer4": "1900"
+  },
+  {
+    "question": "¿Cuál fue el movimiento artístico al que perteneció Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Barroco"
+  },
+  {
+    "question": "¿Cuántas obras de arte se cree que Van Gogh pintó en Auvers-sur-Oise?",
+    "correct_answer": "76",
+    "answer2": "45",
+    "answer3": "32",
+    "answer4": "19"
+  },
+  {
+    "question": "¿Cuál es su obra más famosa que representa la vista de una noche estrellada?",
+    "correct_answer": "La Noche Estrellada",
+    "answer2": "El Jardín de las Rosas",
+    "answer3": "Las Sirenas",
+    "answer4": "La Rendición de Breda"
+  },
+  {
+    "question": "¿En qué ciudad se encuentra el museo que exhibe su trabajo?",
+    "correct_answer": "Amsterdam, Países Bajos",
+    "answer2": "París, Francia",
+    "answer3": "Nueva York, Estados Unidos",
+    "answer4": "Londres, Reino Unido"
+  },
+  {
+    "question": "¿Cuál es el nombre del museo que se encuentra en Amsterdam y cuenta con las obras más importantes de Van Gogh?",
+    "correct_answer": "Museo Van Gogh",
+    "answer2": "Museo de Arte Moderno",
+    "answer3": "Rijksmuseum",
+    "answer4": "Stedelijk Museum"
+  },
+  {
+    "question": "¿A qué ciudad se mudó Vincent van Gogh en 1888?",
+    "correct_answer": "Arles",
+    "answer2": "París",
+    "answer3": "Londres",
+    "answer4": "Bruselas"
+  },
+  {
+    "question": "¿Cuál es el nombre del lugar donde Van Gogh se refugió para tratar su enfermedad?",
+    "correct_answer": "San Remy de Provence",
+    "answer2": "Auvers-sur-Oise",
+    "answer3": "Londres",
+    "answer4": "París"
+  },
+  {
+    "question": "¿Cuál es el nombre del amigo que le escribió cartas a Van Gogh para ayudarlo en su enfermedad?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Émile Bernard",
+    "answer3": "Theo van Gogh",
+    "answer4": "Georges Seurat"
+  },
+  {
+    "question": "¿Cuál fue el principal tratamiento médico que recibió para su enfermedad mental?",
+    "correct_answer": "Electroshock terapia",
+    "answer2": "Terapia ocupacional",
+    "answer3": "Hipnosis",
+    "answer4": "Fisioterapia"
+  },
+  {
+    "question": "¿En qué localidad murió Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise, Francia",
+    "answer2": "Arles, Francia",
+    "answer3": "París, Francia",
+    "answer4": "Amsterdam, Países Bajos"
+  },
+  {
+    "question": "¿Cuál fue el nombre de la enfermera que cuidó a Van Gogh en Auvers-sur-Oise?",
+    "correct_answer": "Jo Bonger",
+    "answer2": "Sien Hoornik",
+    "answer3": "Käthe Kollwitz",
+    "answer4": "Agnes Martin"
+  },
+  {
+    "question": "¿Cuál fue el apodo que le dieron a Van Gogh en la comunidad de Saint-Rémy?",
+    "correct_answer": "el pastor",
+    "answer2": "el pintor loco",
+    "answer3": "el poeta",
+    "answer4": "el filósofo"
+  },
+  {
+    "question": "¿Qué fue la enfermedad que sufrió Vincent Van Gogh durante su estancia en Saint-Rémy-de-Provence?",
+    "correct_answer": "Sífilis",
+    "answer2": "Artritis",
+    "answer3": "Enfermedad mental",
+    "answer4": "Cáncer"
+  },
+  {
+    "question": "¿A qué institución pertenece la exposición que presentó las obras de Van Gogh en Arlés?",
+    "correct_answer": "Metropolitan Museum of Art",
+    "answer2": "National Gallery of Art",
+    "answer3": "Van Gogh National Park",
+    "answer4": "West 8"
+  },
+  {
+    "question": "¿En qué país se encuentra la ciudad donde Van Gogh pasó sus últimos días?",
+    "correct_answer": "Francia",
+    "answer2": "Bélgica",
+    "answer3": "Países Bajos",
+    "answer4": "España"
+  }
+]

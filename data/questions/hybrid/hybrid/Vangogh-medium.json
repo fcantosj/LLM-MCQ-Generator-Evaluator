@@ -1,0 +1,93 @@
+[
+  {
+    "question": "¿En qué ciudad se ubicaba el sanatorio en donde Van Gogh fue internado?",
+    "correct_answer": "Saint-Rémy",
+    "answer2": "París",
+    "answer3": "Londres",
+    "answer4": "Berlín"
+  },
+  {
+    "question": "¿Qué relación tiene la obra 'Almond Blossom' con el artista?",
+    "correct_answer": "Fue encargada por su hijo Vincent Willem van Gogh",
+    "answer2": "Fue creada durante su época en París",
+    "answer3": "Es una de sus obras más famosas",
+    "answer4": "Se la encargó su esposa"
+  },
+  {
+    "question": "¿Cuál fue el título de un libro escrito por su hermana sobre él?",
+    "correct_answer": "La vida y la obra de Vincent van Gogh",
+    "answer2": "El genio de Van Gogh",
+    "answer3": "La verdadera historia de Vincent",
+    "answer4": "El legado de Van Gogh"
+  },
+  {
+    "question": "¿En qué ciudad se ubicó el taller de pintura de Van Gogh en Francia?",
+    "correct_answer": "Arles",
+    "answer2": "Auvers-sur-Oise",
+    "answer3": "Saint-Rémy-de-Provence",
+    "answer4": "Niza"
+  },
+  {
+    "question": "¿Cuál es el título del libro escrito por Steven Naifeh y Gregory White Smith sobre la vida de Van Gogh?",
+    "correct_answer": "Van Gogh: The Life",
+    "answer2": "La vida y obras de Vincent van Gogh",
+    "answer3": "El pintor más famoso del mundo",
+    "answer4": "Vincent en Arlés"
+  },
+  {
+    "question": "¿Qué enfermedad padeció Van Gogh durante su estancia en Saint-Rémy?",
+    "correct_answer": "Esquizofrenia",
+    "answer2": "Artritis reumatoide",
+    "answer3": "Síndrome de Fatiga Crónica",
+    "answer4": "Depresión"
+  },
+  {
+    "question": "¿Qué movimiento artístico fue influenciado por las obras de Van Gogh?",
+    "correct_answer": "Expresionismo",
+    "answer2": "Cubismo",
+    "answer3": "Fauvismo",
+    "answer4": "Puntillismo"
+  },
+  {
+    "question": "¿Cuántas obras de arte se cree que pintó Van Gogh en Auvers-sur-Oise?",
+    "correct_answer": "76",
+    "answer2": "45",
+    "answer3": "100",
+    "answer4": "20"
+  },
+  {
+    "question": "¿Quién fue el amigo que le escribió a Theo sobre la depresión de Van Gogh?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Emile Bernard",
+    "answer3": "John Russell",
+    "answer4": "Paul Cézanne"
+  },
+  {
+    "question": "¿Quién fue el médico que trató a Van Gogh durante su estancia en Arles?",
+    "correct_answer": "Paul Gachet",
+    "answer2": "Dr. Peyron",
+    "answer3": "Dr. Paul Bernard",
+    "answer4": "Dr. Emile Zola"
+  },
+  {
+    "question": "¿A qué período artístico perteneció Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Naturaleza muerta",
+    "answer4": "Arte abstracto"
+  },
+  {
+    "question": "¿Quién escribió un libro sobre la vida de Van Gogh?",
+    "correct_answer": "Steven W. Naifeh y Gregory White Smith",
+    "answer2": "Ronald Pickvance",
+    "answer3": "Alfred Nemeczek",
+    "answer4": "Isabella H. Perry"
+  },
+  {
+    "question": "¿A qué ciudad se mudó Van Gogh en 1888?",
+    "correct_answer": "Arles",
+    "answer2": "Paris",
+    "answer3": "Londres",
+    "answer4": "Amsterdam"
+  }
+]

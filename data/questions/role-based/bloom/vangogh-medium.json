@@ -1,0 +1,51 @@
+[
+  {
+    "question": "¿Qué relación existe entre la obra de Van Gogh y su experiencia en el sur de Francia?",
+    "correct_answer": "Fue allí donde desarrolló su técnica del postimpresionismo, especialmente en sus obras 'Almendros en flor' y 'La noche estrellada'",
+    "answer2": "Fue allí donde se inspiró para crear la serie de cuadros 'Las margaritas'",
+    "answer3": "Fue allí donde conoció a Paul Gauguin, quien le influenció artísticamente",
+    "answer4": "Fue allí donde desarrolló su interés por el expresionismo"
+  },
+  {
+    "question": "¿A qué ciudad se mudó Vincent van Gogh en mayo de 1886 para trabajar como pastor?",
+    "correct_answer": "Nuenen",
+    "answer2": "Arles",
+    "answer3": "Saint-Rémy",
+    "answer4": "Auvers-sur-Oise"
+  },
+  {
+    "question": "¿Qué número de obras se atribuyen a Van Gogh, pero que algunos expertos consideran como posibles falsificaciones?",
+    "correct_answer": "Al menos 45",
+    "answer2": "Hasta 60",
+    "answer3": "Más de 70",
+    "answer4": "No hay un número específico"
+  },
+  {
+    "question": "¿Dónde se cree que nació Vincent van Gogh?",
+    "correct_answer": "Groot-Zundert",
+    "answer2": "Arles",
+    "answer3": "Saint-Rémy-de-Provence",
+    "answer4": "Auvers-sur-Oise"
+  },
+  {
+    "question": "¿En qué ciudad se encontraba el albergue para pobres donde Van Gogh trabajó como pastor?",
+    "correct_answer": "Nuenen",
+    "answer2": "Arles",
+    "answer3": "Saint-Rémy",
+    "answer4": "Auvers-sur-Oise"
+  },
+  {
+    "question": "¿Qué estilo artístico se asocia con la obra de Vincent van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Expresionismo",
+    "answer3": "Fauvismo",
+    "answer4": "Cubismo"
+  },
+  {
+    "question": "¿En qué año se mudó Vincent van Gogh a Arles, lugar donde desarrollaría una de sus fases más creativas?",
+    "correct_answer": "Enero de 1888",
+    "answer2": "Diciembre de 1887",
+    "answer3": "Febrero de 1890",
+    "answer4": "Junio de 1889"
+  }
+]

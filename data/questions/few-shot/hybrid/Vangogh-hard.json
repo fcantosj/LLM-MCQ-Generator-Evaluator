@@ -1,0 +1,72 @@
+[
+  {
+    "question": "¿Qué implicaría que Van Gogh haya estado en Arlés durante un período de 70 días?",
+    "correct_answer": "Que el número de pinturas atribuidas a él podría exceder la cantidad real de trabajo realizado",
+    "answer2": "Que habría tenido tiempo para crear muchas más obras",
+    "answer3": "Que su estilo artístico se habría desarrollado significativamente",
+    "answer4": "Que habría recibido una gran cantidad de apoyo financiero"
+  },
+  {
+    "question": "¿Cuál de las siguientes declaraciones sobre la obra de Van Gogh es más coherente con la información proporcionada?",
+    "correct_answer": "La misère ne finira jamais",
+    "answer2": "La tristesse durera toujours",
+    "answer3": "C'est une grande erreur de se mettre au métier d'artiste.",
+    "answer4": "L'art est un luxe que nous devons tous apprendre à aimer."
+  },
+  {
+    "question": "¿Cuál es el título de una de las obras más famosas de Van Gogh que se cree fue escrita en un momento de depresión?",
+    "correct_answer": "La misère ne finira jamais",
+    "answer2": "La tristesse durera toujours",
+    "answer3": "La vie est belle",
+    "answer4": "Le bonheur existe"
+  },
+  {
+    "question": "¿Qué movimiento artístico rechazó el impresionismo?",
+    "correct_answer": "El postimpresionismo",
+    "answer2": "El expresionismo",
+    "answer3": "El fauvismo",
+    "answer4": "El abstracto"
+  },
+  {
+    "question": "¿Qué movimiento artístico perteneció Van Gogh?",
+    "correct_answer": "Postimpresionismo.",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Barroco"
+  },
+  {
+    "question": "¿Qué afirmó un crítico de arte sobre la obra \"La noche estrellada\"?",
+    "correct_answer": "Es una representación poética del universo",
+    "answer2": "Es una descripción realista de una escena cotidiana",
+    "answer3": "Es una expresión emotiva y personal del artista",
+    "answer4": "Es un análisis científico de la estructura del universo"
+  },
+  {
+    "question": "¿Cuál de los siguientes autores escribió el libro 'La tristesse durera toujours' sobre Van Gogh?",
+    "correct_answer": "François-Bernard Michel",
+    "answer2": "Isabella H. Perry",
+    "answer3": "Alfred Nemeczek",
+    "answer4": "Ronald Pickvance"
+  },
+  {
+    "question": "¿En qué año murió Van Gogh?",
+    "correct_answer": "1890",
+    "answer2": "1885",
+    "answer3": "1900",
+    "answer4": "1920"
+  },
+  {
+    "question": "¿Qué tipo de enfermedad que padeció Van Gogh está bien documentado?",
+    "correct_answer": "La depresión y el trastorno bipolar.",
+    "answer2": "El cáncer y la diabetes",
+    "answer3": "El reumatismo y la artritis",
+    "answer4": "La tuberculosis y el asma"
+  },
+  {
+    "question": "¿Qué crítico de arte mencionó que Van Gogh no habría podido crear tantos cuadros en tan poco tiempo?",
+    "correct_answer": "Hulsker",
+    "answer2": "Sweetman",
+    "answer3": "Walther y Metzger",
+    "answer4": "Perry"
+  }
+]

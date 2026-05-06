@@ -1,0 +1,65 @@
+[
+  {
+    "question": "¿Cuál fue el lugar donde Van Gogh se inspiró para crear algunas de sus obras más famosas?",
+    "correct_answer": "Arles",
+    "answer2": "París",
+    "answer3": "Amsterdam",
+    "answer4": "Londres"
+  },
+  {
+    "question": "¿Qué relación tiene la enfermedad de Van Gogh con su arte?",
+    "correct_answer": "La enfermedad le influyó en sus colores y técnicas",
+    "answer2": "No tuvo ningún impacto en su arte",
+    "answer3": "Fue un factor limitante para su creatividad",
+    "answer4": "Lo alejó de la pintura"
+  },
+  {
+    "question": "¿En qué año murió Van Gogh?",
+    "correct_answer": "1890",
+    "answer2": "1885",
+    "answer3": "1855",
+    "answer4": "1905"
+  },
+  {
+    "question": "¿Qué movimiento artístico fue influenciado por el trabajo de Van Gogh?",
+    "correct_answer": "Fauvismo",
+    "answer2": "Cubismo",
+    "answer3": "Expresionismo",
+    "answer4": "Realismo mágico"
+  },
+  {
+    "question": "¿En qué ciudad vivió Van Gogh durante un tiempo significativo?",
+    "correct_answer": "París",
+    "answer2": "Arles",
+    "answer3": "Auvers-sur-Oise",
+    "answer4": "Amsterdam"
+  },
+  {
+    "question": "¿En qué lugar se inspiró para pintar 'La noche estrellada'?",
+    "correct_answer": "Arles",
+    "answer2": "Auvers-sur-Oise",
+    "answer3": "Saint-Rémy",
+    "answer4": "Montmartre"
+  },
+  {
+    "question": "¿Qué enfermedad padeció Van Gogh en su última etapa de vida?",
+    "correct_answer": "Esquizofrenia",
+    "answer2": "Tuberculosis",
+    "answer3": "Artritis reumatoide",
+    "answer4": "Cáncer"
+  },
+  {
+    "question": "¿Qué movimiento artístico rechazaba las técnicas tradicionales y enfatizaba el color y la expresión emotiva?",
+    "correct_answer": "Expresionismo",
+    "answer2": "Fauvismo",
+    "answer3": "Postimpresionismo",
+    "answer4": "Abstracto"
+  },
+  {
+    "question": "¿Cuál de las siguientes obras es un ejemplo del período que pasó en Auvers-sur-Oise?",
+    "correct_answer": "Los jardines de la casa amarilla",
+    "answer2": "La cabina del bote",
+    "answer3": "La noche estrellada",
+    "answer4": "Las flores azules"
+  }
+]

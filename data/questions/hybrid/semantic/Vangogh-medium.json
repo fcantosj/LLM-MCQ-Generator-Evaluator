@@ -1,0 +1,86 @@
+[
+  {
+    "question": "¿En qué país nació Vincent van Gogh?",
+    "correct_answer": "Bélgica",
+    "answer2": "Países Bajos",
+    "answer3": "Francia",
+    "answer4": "Alemania"
+  },
+  {
+    "question": "¿Cuál fue la enfermedad que sufrió Van Gogh durante su vida?",
+    "correct_answer": "Depresión y epilepsia",
+    "answer2": "Artritis reumatoide",
+    "answer3": "Enfermedad de Alzheimer",
+    "answer4": "Esclerosis múltiple"
+  },
+  {
+    "question": "¿Qué estilo artístico desarrolló Van Gogh en su época en Arlés?",
+    "correct_answer": "El movimiento fauvista",
+    "answer2": "El impresionismo",
+    "answer3": "El postimpresionismo",
+    "answer4": "El cubismo"
+  },
+  {
+    "question": "¿Cuál fue el lugar donde Van Gogh se quedó para tratar su enfermedad?",
+    "correct_answer": "El hospital de Saint-Rémy",
+    "answer2": "La clínica de Auvers-sur-Oise",
+    "answer3": "El sanatorio de Arlés",
+    "answer4": "El manicomio de Lyon"
+  },
+  {
+    "question": "¿A qué ciudad se mudó Van Gogh para aprender el arte del grabado?",
+    "correct_answer": "París",
+    "answer2": "Lyon",
+    "answer3": "Ginebra",
+    "answer4": "Múnich"
+  },
+  {
+    "question": "¿Cuántos años vivió Van Gogh después de su ingreso en el hospital de Saint-Rémy?",
+    "correct_answer": "1 año",
+    "answer2": "6 meses",
+    "answer3": "Un mes",
+    "answer4": "Ninguno"
+  },
+  {
+    "question": "¿Cuál fue el objetivo principal de los impresionistas y postimpresionistas en su arte?",
+    "correct_answer": "Capturar la luz y la atmósfera en sus obras",
+    "answer2": "Crear obras de gran tamaño",
+    "answer3": "Desafiar las convenciones artísticas",
+    "answer4": "Ninguno"
+  },
+  {
+    "question": "¿Cuántas obras de Van Gogh se cree que son auténticas?",
+    "correct_answer": "Alrededor del 80%",
+    "answer2": "Más del 90%",
+    "answer3": "Menos del 70%",
+    "answer4": "Ninguno"
+  },
+  {
+    "question": "¿A qué movimiento artístico se refiere la obra 'La noche estrellada'?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Fauvismo"
+  },
+  {
+    "question": "¿En qué región de los Países Bajos nació Vincent van Gogh?",
+    "correct_answer": "Norte",
+    "answer2": "Este",
+    "answer3": "Oeste",
+    "answer4": "Sur"
+  },
+  {
+    "question": "¿Quién fue su amigo y admirador, quien se convirtió en uno de sus modelos?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Emile Bernard",
+    "answer3": "Georges Seurat",
+    "answer4": "Henri de Toulouse-Lautrec"
+  },
+  {
+    "question": "¿Qué libro de Van Gogh trata sobre la vida de un campesino?",
+    "correct_answer": "La vida de los campesinos",
+    "answer2": "Los trabajadores del campo",
+    "answer3": "El campesinado en la sociedad contemporánea",
+    "answer4": "El trabajo agrícola"
+  }
+]

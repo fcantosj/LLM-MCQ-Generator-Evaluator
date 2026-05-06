@@ -1,0 +1,100 @@
+[
+  {
+    "question": "¿Cuántos años tenía Van Gogh cuando murió?",
+    "correct_answer": "37",
+    "answer2": "45",
+    "answer3": "25",
+    "answer4": "50"
+  },
+  {
+    "question": "¿En qué país nació Vincent van Gogh?",
+    "correct_answer": "Países Bajos",
+    "answer2": "Francia",
+    "answer3": "Alemania",
+    "answer4": "Inglaterra"
+  },
+  {
+    "question": "¿Qué estilo artístico se asocia con Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Expresionismo",
+    "answer4": "Cubismo"
+  },
+  {
+    "question": "¿Dónde se encuentra la ciudad donde Van Gogh pasó su último período creativo?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Arles",
+    "answer3": "París",
+    "answer4": "Londres"
+  },
+  {
+    "question": "¿Qué es famosa su obra 'La noche estrellada' por?",
+    "correct_answer": "Su representación de la naturaleza y las emociones humanas",
+    "answer2": "Su belleza en forma de arte",
+    "answer3": "Su innovadora técnica",
+    "answer4": "Su significado simbólico"
+  },
+  {
+    "question": "¿Cuál fue su último lugar de residencia en Francia?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Arles",
+    "answer3": "Saint-Rémy-de-Provence",
+    "answer4": "París"
+  },
+  {
+    "question": "¿Dónde se suicidó Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Arles",
+    "answer3": "Saint-Rémy-de-Provence",
+    "answer4": "París"
+  },
+  {
+    "question": "¿Qué artista le enseñó Van Gogh?",
+    "correct_answer": "Antoniado Mauve",
+    "answer2": "Vincent van Gogh",
+    "answer3": "Pablo Picasso",
+    "answer4": "Salvador Dali"
+  },
+  {
+    "question": "¿Qué profesión eligió antes de dedicarse a la pintura?",
+    "correct_answer": "Pastor",
+    "answer2": "Médico",
+    "answer3": "Pintor",
+    "answer4": "Comerciante"
+  },
+  {
+    "question": "¿Cuál es el nombre del médico que atendió a Van Gogh durante su estancia en Arles?",
+    "correct_answer": "Dr. Paul Gachet",
+    "answer2": "Dr. Louis Pasteur",
+    "answer3": "Dr. Marcel Mauss",
+    "answer4": "Dr. Albert Schweitzer"
+  },
+  {
+    "question": "¿Qué ciudad visitó Van Gogh antes de suicidarse?",
+    "correct_answer": "París",
+    "answer2": "Londres",
+    "answer3": "Madrid",
+    "answer4": "Berlín"
+  },
+  {
+    "question": "¿Qué ciudad es famosa por ser el lugar donde Van Gogh pintó 'La noche estrellada'?",
+    "correct_answer": "Arles",
+    "answer2": "París",
+    "answer3": "Amsterdam",
+    "answer4": "Róterdam"
+  },
+  {
+    "question": "¿Cómo se llama el pintor que más influyó en la obra de Van Gogh?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Claude Monet",
+    "answer3": "Pablo Picasso",
+    "answer4": "Salvador Dalí"
+  },
+  {
+    "question": "¿Cómo se llama la ciudad donde Van Gogh pasó su infancia?",
+    "correct_answer": "Groot-Zundert",
+    "answer2": "Amsterdam",
+    "answer3": "Róterdam",
+    "answer4": "Leiden"
+  }
+]

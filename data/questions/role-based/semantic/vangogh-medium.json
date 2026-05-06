@@ -1,0 +1,100 @@
+[
+  {
+    "question": "¿Dónde nació Vincent van Gogh?",
+    "correct_answer": "Groot-Zundert",
+    "answer2": "Amsterdam",
+    "answer3": "París",
+    "answer4": "Bruselas"
+  },
+  {
+    "question": "¿Qué ciudad fue donde Van Gogh pintó 'La noche estrellada'?",
+    "correct_answer": "Arles",
+    "answer2": "Auvers-sur-Oise",
+    "answer3": "Saint-Rémy-de-Provence",
+    "answer4": "París"
+  },
+  {
+    "question": "¿Cuántos años vivió Van Gogh en Arlés?",
+    "correct_answer": "1 año",
+    "answer2": "6 meses",
+    "answer3": "2 años",
+    "answer4": "No se sabe con certeza"
+  },
+  {
+    "question": "¿Qué estilo artístico se asocia con Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Expresionismo",
+    "answer4": "Futurismo"
+  },
+  {
+    "question": "¿Qué fue la causa probable de la muerte de Van Gogh?",
+    "correct_answer": "Un disparo en la cabeza",
+    "answer2": "La tuberculosis",
+    "answer3": "El cáncer de pulmón",
+    "answer4": "El suicidio"
+  },
+  {
+    "question": "¿Dónde se encuentra la casa amarilla de Van Gogh en Arlés?",
+    "correct_answer": "El Ruelle Street",
+    "answer2": "La Place Jean Jaurès",
+    "answer3": "El Camino del Sol",
+    "answer4": "La Calle del Arte"
+  },
+  {
+    "question": "¿Cuál fue el tema principal de la obra 'La misère ne finira jamais'?",
+    "correct_answer": "El sufrimiento y la pobreza",
+    "answer2": "El amor y la pasión",
+    "answer3": "La naturaleza y la vida",
+    "answer4": "La religión y la fe"
+  },
+  {
+    "question": "¿Qué tema trató en su cuadro 'La noche estrellada'?",
+    "correct_answer": "Un cielo nocturno con estrellas",
+    "answer2": "Un paisaje de montaña",
+    "answer3": "Una escena urbana",
+    "answer4": "Un jardín de flores"
+  },
+  {
+    "question": "¿Cómo se conoce a la casa donde Van Gogh pintó 'La noche estrellada'?",
+    "correct_answer": "Casa de San Rémí",
+    "answer2": "Casa amarilla",
+    "answer3": "Casa de las estrellas",
+    "answer4": "Casa del jardín"
+  },
+  {
+    "question": "¿Qué pintor influenció a Van Gogh durante su tiempo en París?",
+    "correct_answer": "Gustave Caillebotte",
+    "answer2": "Claude Monet",
+    "answer3": "Pierre-Auguste Renoir",
+    "answer4": "Paul Gauguin"
+  },
+  {
+    "question": "¿Cuál fue el nombre del lugar donde Van Gogh se refugió después de su período en la clínica?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Saint-Rémy",
+    "answer3": "Giverny",
+    "answer4": "Vézelay"
+  },
+  {
+    "question": "¿Quién fue el amigo de Van Gogh que se unió a él en Arles?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Emil Bernard",
+    "answer3": "Émile Schuffenecker",
+    "answer4": "Antonin Valabregue"
+  },
+  {
+    "question": "¿Qué número de obras que se atribuyen a Van Gogh son consideradas dudosas o falsificaciones?",
+    "correct_answer": "Al menos 45",
+    "answer2": "30",
+    "answer3": "20",
+    "answer4": "15"
+  },
+  {
+    "question": "¿Cuál era el nombre del cuadro que pintó en Saint-Rémy-de-Provence?",
+    "correct_answer": "Alzada de la cama después de una crisis",
+    "answer2": "La miseria no termina jamás",
+    "answer3": "La tristeza durará siempre",
+    "answer4": "El poema que inspiró un cuadro de Van Gogh"
+  }
+]

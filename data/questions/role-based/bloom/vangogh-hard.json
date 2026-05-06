@@ -1,0 +1,93 @@
+[
+  {
+    "question": "¿Cómo se relaciona la enfermedad de Vincent van Gogh con su producción artística en Arles?",
+    "correct_answer": "Se cree que su enfermedad, posiblemente trastorno bipolar o esquizofrenia, influyó en la intensidad y experimentación de sus obras en Arles.",
+    "answer2": "Influyó en la elección de colores",
+    "answer3": "Fue el resultado directo de su trabajo en Arles",
+    "answer4": "No tuvo ningún impacto en su arte"
+  },
+  {
+    "question": "Un crítico de arte diría que la obra 'La noche estrellada' es una representación poética de la soledad porque...",
+    "correct_answer": "...la pintura evoca un sentido de aislamiento y quietud en medio del universo infinito",
+    "answer2": "...la obra refleja la complejidad del arte moderno",
+    "answer3": "...la utilización de colores vibrantes crea un efecto de alegría",
+    "answer4": "...la composición simétrica es una representación de la armonía universal"
+  },
+  {
+    "question": "¿Qué país fue donde Vincent van Gogh pasó su infancia?",
+    "correct_answer": "Bélgica",
+    "answer2": "Francia",
+    "answer3": "Países Bajos",
+    "answer4": "Alemania"
+  },
+  {
+    "question": "¿Cuál de las siguientes descripciones es más coherente con la obra 'El jardín de los tulipanes' de Van Gogh?",
+    "correct_answer": "Un paisaje impresionista que representa una escena cotidiana en un jardín lleno de flores",
+    "answer2": "Una representación abstracta de la naturaleza que busca transmitir emociones",
+    "answer3": "Un retrato de la vida rural holandesa durante el siglo XIX",
+    "answer4": "Un bodegón con una composición geométrica y colores vibrantes"
+  },
+  {
+    "question": "Según el texto, en qué lugar Van Gogh estuvo antes de su muerte",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Arles",
+    "answer3": "Paris",
+    "answer4": "Nuenen"
+  },
+  {
+    "question": "Un crítico de arte diría que \"La Cama\" de Van Gogh es un ejemplo de expresionismo debido a su uso exagerado y emocional de los colores.",
+    "correct_answer": "Es cierto, ya que el cuadro muestra una gran expresión emocional y el uso intenso de colores",
+    "answer2": "No, porque el estilo del cuadro es más realista que expresionista",
+    "answer3": "No, porque la obra no muestra una gran variedad de colores",
+    "answer4": "No, porque el tema del cuadro no es emocionalmente intenso"
+  },
+  {
+    "question": "Un crítico de arte diría que 'La cama' es una obra importante porque...?",
+    "correct_answer": "Muestra la influencia del impresionismo y el realismo en su estilo",
+    "answer2": "Describe un momento íntimo en la vida cotidiana del artista",
+    "answer3": "Representa un cambio significativo en su técnica de pintura",
+    "answer4": "Es una crítica social sobre las condiciones laborales de los trabajadores"
+  },
+  {
+    "question": "Si Van Gogh escribió que 'la tristeza durará siempre', ¿qué implica sobre su visión del arte y la vida",
+    "correct_answer": "Que creía que el arte era una forma de expresar y superar la tristeza",
+    "answer2": "Que consideraba que la creatividad era una forma de escapismo",
+    "answer3": "Que pensaba que la felicidad era un estado imposible alcanzar",
+    "answer4": "Que creía que el arte debía ser una crítica social"
+  },
+  {
+    "question": "Un crítico de arte diría que 'La Cama' (1889) es un ejemplo de la influencia del impresionismo en Van Gogh porque... ",
+    "correct_answer": "Muestra una preocupación por capturar la luz y los colores en el momento presente",
+    "answer2": "Es una obra maestra que representa la evolución del estilo artístico de Van Gogh hacia un período más expresionista",
+    "answer3": "El uso de colores vibrantes y contrastes intensos se debe a la influencia de los impresionistas",
+    "answer4": "La composición geométrica es una característica típica del arte moderno"
+  },
+  {
+    "question": "¿Qué conclusión se puede sacar sobre el estado mental de Van Gogh si sabemos que escribió cartas que expresaban su lucha contra la depresión y la melancolía?",
+    "correct_answer": "Se deduce que Van Gogh estaba experimentando una gran cantidad de tristeza y desesperanza",
+    "answer2": "Van Gogh probablemente estaba en una época de gran creatividad y productividad, pero también era consciente de sus propias debilidades emocionales",
+    "answer3": "El crítico Hulsker subestimó el número real de obras creadas por Van Gogh durante su estancia en Auvers-sur-Oise, que refleja un estado mental más estable",
+    "answer4": "La obra de Van Gogh es tan buena que merece ser atribuida a tantos artistas como sea posible y no tiene relación con su estado mental"
+  },
+  {
+    "question": "¿Qué crítica del arte dirías que esta obra es 'El Café de la Noche' porque...",
+    "correct_answer": "La luz cálida y el ambiente relajado evocan una sensación de tranquilidad",
+    "answer2": "La obra presenta un estilo realista y detallado",
+    "answer3": "La pintura tiene un fuerte énfasis en la expresión emocional",
+    "answer4": "La composición es geométrica y abstracta"
+  },
+  {
+    "question": "¿Qué implica sobre la relación entre la salud mental y la productividad artística de Van Gogh si se considera que 'La misère ne finira jamais'?",
+    "correct_answer": "Que su producción artística era influenciada por sus problemas de salud",
+    "answer2": "Que no había una conexión clara entre su salud y arte",
+    "answer3": "Que la depresión le dio inspiración para crear obras maestras",
+    "answer4": "Que no había relación entre la miseria y su arte"
+  },
+  {
+    "question": "¿Qué se puede inferir sobre la salud mental de Van Gogh durante su estancia en Auvers-sur-Oise, considerando que produjo un número elevado de obras en un período de tiempo relativamente corto?",
+    "correct_answer": "Probablemente padeció de depresión y ansiedad",
+    "answer2": "Probablemente tenía una fuerte inspiración creativa",
+    "answer3": "Probablemente estaba experimentando con nuevos estilos artísticos",
+    "answer4": "Probablemente había sufrido un trauma emocional reciente"
+  }
+]

@@ -1,0 +1,100 @@
+[
+  {
+    "question": "¿Cuál fue el lugar donde Vincent van Gogh pasó su infancia y adolescencia?",
+    "correct_answer": "Groot-Zundert",
+    "answer2": "Zundert",
+    "answer3": "Breda",
+    "answer4": "Rotterdam"
+  },
+  {
+    "question": "¿Qué fue el período de la vida de Van Gogh en que experimentó un cambio significativo en su arte?",
+    "correct_answer": "Arte Post-Impresionista",
+    "answer2": "Arte Expressionista",
+    "answer3": "Arte Impresionista",
+    "answer4": "Arte Abstrato"
+  },
+  {
+    "question": "¿Cuántos cuadros de Van Gogh se cree que pueden ser falsificaciones?",
+    "correct_answer": "At least 45",
+    "answer2": "At most 30",
+    "answer3": "Around 60",
+    "answer4": "More than 70"
+  },
+  {
+    "question": "¿Quién escribió un libro sobre la vida y el arte de Van Gogh llamado 'Van Gogh: The Life'?",
+    "correct_answer": "Naomi Bliven",
+    "answer2": "William Shakespeare",
+    "answer3": "Robert Louis Stevenson",
+    "answer4": "Stephen Naifeh"
+  },
+  {
+    "question": "¿Cuál era el título de su famoso cuadro de una casa amarilla en Arlés?",
+    "correct_answer": "La Casa Amarilla",
+    "answer2": "La Catedral de Arlés",
+    "answer3": "El Jardín de las Rosas",
+    "answer4": "La Calle Principal de Arlés"
+  },
+  {
+    "question": "¿Dónde se encuentra la casa de Van Gogh en Arlés?",
+    "correct_answer": "En el número 2 del callejón del Este",
+    "answer2": "En el número 1 del callejón del Este",
+    "answer3": "En el número 3 del callejón del Este",
+    "answer4": "En el número 5 del callejón del Oeste"
+  },
+  {
+    "question": "¿Cuál fue el nombre de la enfermera que cuidó a Van Gogh en Auvers-sur-Oise?",
+    "correct_answer": "Pauquet",
+    "answer2": "Lemoine",
+    "answer3": "Roussel",
+    "answer4": "Delafontaine"
+  },
+  {
+    "question": "¿Qué estilo artístico se asocia con la obra de Vincent van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Expresionismo",
+    "answer4": "Fauvismo"
+  },
+  {
+    "question": "¿Qué ciudad es considerada el lugar de nacimiento de la carrera artística de Vincent van Gogh?",
+    "correct_answer": "Groot-Zundert, Países Bajos",
+    "answer2": "Arlés, Francia",
+    "answer3": "Amsterdam, Países Bajos",
+    "answer4": "París, Francia"
+  },
+  {
+    "question": "¿Cuál fue la enfermedad principal diagnosticada a Vincent Van Gogh durante su vida?",
+    "correct_answer": "Epilépsia",
+    "answer2": "Depresión",
+    "answer3": "Esquizofrenia",
+    "answer4": "Parálisis"
+  },
+  {
+    "question": "¿Cuál fue el último lugar donde Vincent Van Gogh se hospedó antes de su muerte?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Saint-Rémy-de-Provence",
+    "answer3": "Lyon",
+    "answer4": "París"
+  },
+  {
+    "question": "¿Qué pintor influyó en el estilo y la técnica de Vincent van Gogh?",
+    "correct_answer": "Jean-François Millet",
+    "answer2": "Jules Breton",
+    "answer3": "Camille Corot",
+    "answer4": "Eugène Fromentin"
+  },
+  {
+    "question": "¿Cuál fue el nombre del médico que atendió a Vincent van Gogh en su última enfermedad?",
+    "correct_answer": "Dr. Paul Gachet",
+    "answer2": "Dr. Théophile Peyron",
+    "answer3": "Dr. Fernand Pailleur",
+    "answer4": "Dr. Albert Biot"
+  },
+  {
+    "question": "¿Cuál fue el nombre del médico que atendió a Van Gogh en Arles?",
+    "correct_answer": "Dr. Gachet",
+    "answer2": "Dr. Rey",
+    "answer3": "Dr. Maire",
+    "answer4": "Dr. Féliu"
+  }
+]

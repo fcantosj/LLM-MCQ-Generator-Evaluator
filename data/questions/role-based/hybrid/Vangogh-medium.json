@@ -1,0 +1,72 @@
+[
+  {
+    "question": "¿Cuál fue el resultado de la concesión del estatus oficial al Parque Nacional Van Gogh en 2025?",
+    "correct_answer": "El parque se convirtió en una atracción turística y cultural",
+    "answer2": "Se redujo la cantidad de visitantes que asisten a los museos",
+    "answer3": "El gobierno aumentó el presupuesto para la conservación del arte",
+    "answer4": "La comunidad local se opuso al desarrollo del parque"
+  },
+  {
+    "question": "¿Qué ciudad fue el lugar donde Van Gogh pintó 'La casa amarilla', una de sus obras más famosas?",
+    "correct_answer": "Arles",
+    "answer2": "Ámsterdam",
+    "answer3": "París",
+    "answer4": "Londres"
+  },
+  {
+    "question": "¿Qué enfermedad padecía Van Gogh durante su estancia en Saint-Rémy?",
+    "correct_answer": "Esquizofrenia",
+    "answer2": "Tuberculosis",
+    "answer3": "Artritis reumatoide",
+    "answer4": "Cáncer"
+  },
+  {
+    "question": "¿Quién fue el psiquiatra que trataba a Van Gogh en Saint-Rémy?",
+    "correct_answer": "Dr. Théophile Peyron",
+    "answer2": "Dr. Sigmund Freud",
+    "answer3": "Dr. Carl Jung",
+    "answer4": "Dr. Salvador Dalí"
+  },
+  {
+    "question": "¿Cuál fue el lugar donde Vincent van Gogh recibió tratamiento por su enfermedad?",
+    "correct_answer": "Sanatorio de Saint-Rémy",
+    "answer2": "Hospital de Arlés",
+    "answer3": "Museo Van Gogh",
+    "answer4": "Clínica de París"
+  },
+  {
+    "question": "¿Qué obra de arte es una representación simbólica de su estado emocional durante su estancia en Saint-Rémy?",
+    "correct_answer": "El 'Jardín de los zorrinos'",
+    "answer2": "La noche estrellada",
+    "answer3": "Algunas obras que pintó en el hospital",
+    "answer4": "Ninguna de las anteriores"
+  },
+  {
+    "question": "¿Qué estilo artístico influyó en la obra temprana de Van Gogh?",
+    "correct_answer": "El impresionismo francés",
+    "answer2": "La obra de los Fauves",
+    "answer3": "La escuela de Barbizon",
+    "answer4": "El romanticismo alemán"
+  },
+  {
+    "question": "¿Cuál de las siguientes ciudades fue un lugar importante para la vida y el trabajo de Van Gogh?",
+    "correct_answer": "Arles",
+    "answer2": "París",
+    "answer3": "Amsterdam",
+    "answer4": "Londres"
+  },
+  {
+    "question": "¿Qué tipo de arte es conocido por sus obras 'La noche estrellada' y 'El café de la noche'? ",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Cubismo",
+    "answer3": "Fauvismo",
+    "answer4": "Expresionismo"
+  },
+  {
+    "question": "¿Qué relación tiene Van Gogh con el famoso cuadro 'La Noche Estrellada'?",
+    "correct_answer": "Ninguna, fue pintado por Vincent van Gogh pero es más conocido como 'La Cabaña Amarilla'",
+    "answer2": "Lo pintó en su época azul",
+    "answer3": "Es uno de sus cuadros más famosos",
+    "answer4": "Es un ejemplo de su estilo expresionista"
+  }
+]

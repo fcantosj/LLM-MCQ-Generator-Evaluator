@@ -1,0 +1,51 @@
+[
+  {
+    "question": "¿Qué tema se refleja en la obra 'Fishing Boats on the Beach at Saintes-Maries-de-la-Mer', de 1888?",
+    "correct_answer": "La vida cotidiana en el sur de Francia",
+    "answer2": "La batalla de Waterloo",
+    "answer3": "La Revolución Francesa",
+    "answer4": "El romanticismo en la pintura"
+  },
+  {
+    "question": "Un crítico de arte diría que esta obra es un ejemplo de postimpresionismo porque... ",
+    "correct_answer": "Por su uso innovador de colores y formas para crear una atmósfera emotiva",
+    "answer2": "Por su representación realista de la naturaleza",
+    "answer3": "Por su adopción de estilos europeos en lugar de americanos",
+    "answer4": "Por su énfasis en la expresión subjetiva sobre la observación objetiva"
+  },
+  {
+    "question": "¿Cuál de estas interpretaciones es más coherente con la visión de Van Gogh sobre el arte?",
+    "correct_answer": "El arte debe ser una forma de expresar la verdad y la autenticidad del artista",
+    "answer2": "El arte debe seguir las reglas tradicionales para crear obras de calidad",
+    "answer3": "El arte debe ser una forma de entretenimiento para el público en general",
+    "answer4": "El arte debe ser una forma de promover la revolución social"
+  },
+  {
+    "question": "Un historiador del arte diría que la serie de obras de Van Gogh creadas durante su estancia en Arlés reflejan un período de gran creatividad y experimentación artística.",
+    "correct_answer": "La obra 'El cafetín de noche' (1888) es una representación de la vida nocturna en el café donde Van Gogh pasaba mucho tiempo.",
+    "answer2": "La serie de obras de Van Gogh creadas durante su estancia en Arlés fue influenciada por la arquitectura de la ciudad",
+    "answer3": "La obra 'La noche estrellada' (1889) no muestra un período de gran creatividad y experimentación artística",
+    "answer4": "La serie de obras de Van Gogh creadas durante su estancia en Arlés refleja una mayor atención a los detalles y la observación cuidadosa de los colores"
+  },
+  {
+    "question": "Un crítico de arte diría que esta obra de Van Gogh es 'El Jardín de los Olivos' porque...",
+    "correct_answer": "Porque la obra destaca la tensión entre la naturaleza y la civilización.",
+    "answer2": "Porque la obra refleja el estado emocional del artista en ese momento.",
+    "answer3": "Porque la obra es una representación precisa de un jardín olivo",
+    "answer4": "Porque la obra fue creada como parte de un proyecto financiado por el gobierno."
+  },
+  {
+    "question": "Un crítico de arte diría que esta obra es 'una expresión intensa y emocional del dolor y la angustia' porque",
+    "correct_answer": "su uso de colores vibrantes y su composición dinámica transmiten una sensación de tormenta interior",
+    "answer2": "refleja directamente el período de salud mental de Van Gogh en Saint-Rémy",
+    "answer3": "se alinea con la tendencia del expresionismo alemán en ese momento",
+    "answer4": "es una obra que representa la armonía y la tranquilidad de la naturaleza"
+  },
+  {
+    "question": "Un crítico de arte diría que esta obra es una representación del lado oscuro de la personalidad de Van Gogh porque.",
+    "correct_answer": "Se inspiró en su propia lucha con la tristeza y la miseria.",
+    "answer2": "La técnica utilizada por el artista refleja una mayor complejidad emocional",
+    "answer3": "El colorido de la obra es característico de un período de su vida donde experimentó cambios significativos",
+    "answer4": "El tema de la pintura es una representación directa de sus ideas filosóficas"
+  }
+]

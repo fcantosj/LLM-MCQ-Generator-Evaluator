@@ -1,0 +1,100 @@
+[
+  {
+    "question": "¿En qué ciudad se estableció Van Gogh en 1888?",
+    "correct_answer": "Arles",
+    "answer2": "Paris",
+    "answer3": "Marsella",
+    "answer4": "Lyon"
+  },
+  {
+    "question": "¿Qué enfermedad sufrió Van Gogh durante su vida?",
+    "correct_answer": "Epilpesia",
+    "answer2": "Esquizofrenia",
+    "answer3": "Depresión",
+    "answer4": "Alzheimer"
+  },
+  {
+    "question": "¿Cuál fue el nombre de su hermano mayor?",
+    "correct_answer": "Theo",
+    "answer2": "Vincent",
+    "answer3": "Jan",
+    "answer4": "Willem"
+  },
+  {
+    "question": "¿Qué es la teoría de que más del 50% de las obras atribuidas a Van Gogh son falsificaciones?",
+    "correct_answer": "Teoría de Hulsker",
+    "answer2": "Teoría de Sweetman",
+    "answer3": "Teoría de Walther y Metzger",
+    "answer4": "Teoría de Perry"
+  },
+  {
+    "question": "¿Cuántas cartas escribió a su hermano Theo entre 1880 y 1890?",
+    "correct_answer": "900",
+    "answer2": "800",
+    "answer3": "1000",
+    "answer4": "1200"
+  },
+  {
+    "question": "¿Cuál fue el estilo artístico que Van Gogh dominó en sus obras?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Preimpresionismo",
+    "answer4": "Fauvismo"
+  },
+  {
+    "question": "¿Qué obra de Van Gogh es considerada una de sus últimas obras antes de su muerte?",
+    "correct_answer": "La casa amarilla en Auvers-sur-Oise",
+    "answer2": "El jardín de la casa amarilla en Arles",
+    "answer3": "La iglesia de Saint-Paul en París",
+    "answer4": "El puente de Argenteuil en Londres"
+  },
+  {
+    "question": "¿Cuál fue el lugar donde Van Gogh finalmente encontró la paz en su vida?",
+    "correct_answer": "El jardín de la casa amarilla en Auvers-sur-Oise",
+    "answer2": "La habitación del hospital psiquiátrico",
+    "answer3": "Su apartamento en París",
+    "answer4": "Su hogar familiar en Zundert"
+  },
+  {
+    "question": "¿En qué año murió Vincent van Gogh?",
+    "correct_answer": "1890",
+    "answer2": "1889",
+    "answer3": "1891",
+    "answer4": "1895"
+  },
+  {
+    "question": "¿Dónde se encuentra la casa amarilla de Van Gogh en el presente?",
+    "correct_answer": "Museo Vincent van Gogh",
+    "answer2": "Casa Museo Vincent van Gogh",
+    "answer3": "El hogar de Vincent van Gogh",
+    "answer4": "La casa amarilla"
+  },
+  {
+    "question": "¿Cuál fue el número de obras que atribuyó a Van Gogh?",
+    "correct_answer": "900",
+    "answer2": "1200",
+    "answer3": "1500",
+    "answer4": "1800"
+  },
+  {
+    "question": "¿Qué médico trató a Van Gogh en Arlés?",
+    "correct_answer": "Dr. Paul Gachet",
+    "answer2": "Dr. Théophile Peyron",
+    "answer3": "Dr. Paul Bertin",
+    "answer4": "Dr. Louis Pasture"
+  },
+  {
+    "question": "¿Cuál fue el nombre del amigo que se encargó de enterrar a Van Gogh después de su muerte?",
+    "correct_answer": "Paul Gauguin",
+    "answer2": "Emile Bernard",
+    "answer3": "Theo van Gogh",
+    "answer4": "Ninguno de los anteriores"
+  },
+  {
+    "question": "¿A qué época artística pertenece la obra 'La noche estrellada'?",
+    "correct_answer": "Posimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Preimpresionismo",
+    "answer4": "Ninguna de las anteriores"
+  }
+]

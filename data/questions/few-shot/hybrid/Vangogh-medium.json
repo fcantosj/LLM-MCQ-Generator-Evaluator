@@ -1,0 +1,107 @@
+[
+  {
+    "question": "¿Qué relación tiene el período de tiempo que Van Gogh pasó en Auvers-sur-Oise con la cantidad de obras que se le atribuyen?",
+    "correct_answer": "El número de obras que se le atribuyen excede la cantidad de trabajo que podría haber hecho en los 70 días que estuvo allí antes de su muerte.",
+    "answer2": "La mayoría de sus obras más famosas fueron creadas durante ese período",
+    "answer3": "Se cree que creó más obras durante ese tiempo debido a su salud mejorada",
+    "answer4": "Pocas de las obras que se le atribuyen son del período en Auvers-sur-Oise"
+  },
+  {
+    "question": "¿Qué movimiento artístico se asocia con la obra 'La noche estrellada'?",
+    "correct_answer": "Postimpresionismo.",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Barroco"
+  },
+  {
+    "question": "¿Cuál de los siguientes libros es una biografía de Van Gogh?",
+    "correct_answer": "Van Gogh: The Life.",
+    "answer2": "La misère ne finira jamais",
+    "answer3": "La tristesse durera toujours",
+    "answer4": "Un libro sobre la historia del arte"
+  },
+  {
+    "question": "¿Qué ciudad es considerada la última residencia de Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Arles",
+    "answer3": "París",
+    "answer4": "Amsterdam"
+  },
+  {
+    "question": "¿En qué ciudad se refirió a sí mismo como \"el rey de la miseria\"?",
+    "correct_answer": "Arles",
+    "answer2": "Saint-Rémy",
+    "answer3": "Auvers-sur-Oise",
+    "answer4": "París"
+  },
+  {
+    "question": "¿Cuál es el título del libro escrito por Steven Naifeh y Gregory White Smith sobre la vida de Van Gogh?",
+    "correct_answer": "Van Gogh: The Life",
+    "answer2": "The Starry Night",
+    "answer3": "Sunflowers",
+    "answer4": "La noche estrellada"
+  },
+  {
+    "question": "¿En qué año falleció Van Gogh?",
+    "correct_answer": "1890",
+    "answer2": "1889",
+    "answer3": "1901",
+    "answer4": "1910"
+  },
+  {
+    "question": "¿En qué ciudad nació Van Gogh?",
+    "correct_answer": "Ginebra",
+    "answer2": "París",
+    "answer3": "Amsterdam",
+    "answer4": "Londres"
+  },
+  {
+    "question": "¿Qué tipo de arte creó Van Gogh en su mayoría?",
+    "correct_answer": "Pinturas al óleo",
+    "answer2": "Grabados",
+    "answer3": "Dibujos",
+    "answer4": "Esculturas"
+  },
+  {
+    "question": "¿Dónde está enterrado Van Gogh?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "París",
+    "answer3": "Londres",
+    "answer4": "Amsterdam"
+  },
+  {
+    "question": "¿En qué ciudad se encuentra el Metropolitan Museum of Art que expuso las obras de Van Gogh en Arles?",
+    "correct_answer": "Nueva York",
+    "answer2": "París",
+    "answer3": "Londres",
+    "answer4": "Roma"
+  },
+  {
+    "question": "¿Qué autor escribió una biografía sobre la vida de Van Gogh?",
+    "correct_answer": "Steven Naifeh y Gregory White Smith",
+    "answer2": "Alfred Nemeczek",
+    "answer3": "Isabella H. Perry",
+    "answer4": "Ronald Pickvance"
+  },
+  {
+    "question": "¿En qué lugar se encuentra la casa de Van Gogh en Arlés?",
+    "correct_answer": "Place Lamartine",
+    "answer2": "Place des Lices",
+    "answer3": "Place Victor Hugo",
+    "answer4": "Place Georges Pompidou"
+  },
+  {
+    "question": "¿Cuál fue el nombre del libro escrito por Steven Naifeh y Gregory White Smith sobre la vida de Van Gogh?",
+    "correct_answer": "Van Gogh: The Life",
+    "answer2": "El arte de Van Gogh",
+    "answer3": "La vida y obra de Vincent van Gogh",
+    "answer4": "El suicidio de Van Gogh"
+  },
+  {
+    "question": "¿Cuál es el nombre del libro que investiga la autenticidad de las obras atribuidas a Van Gogh?",
+    "correct_answer": "At least 45 van Goghs may well be fakes",
+    "answer2": "La vida de Van Gogh",
+    "answer3": "El postimpresionismo",
+    "answer4": "Las obras de Van Gogh"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "question": "¿En qué año nació Van Gogh?",
+    "correct_answer": "1853",
+    "answer2": "1840",
+    "answer3": "1865",
+    "answer4": "1900"
+  },
+  {
+    "question": "¿Cuál es su obra más famosa?",
+    "correct_answer": "La noche estrellada",
+    "answer2": "La rendición de Breda",
+    "answer3": "El dormitorio",
+    "answer4": "Las Meninas"
+  },
+  {
+    "question": "¿A qué movimiento artístico perteneció Van Gogh?",
+    "correct_answer": "Postimpresionismo",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Barroco"
+  },
+  {
+    "question": "¿Dónde se ubica la ciudad en la que Van Gogh pintó 'La noche estrellada'?",
+    "correct_answer": "Arles",
+    "answer2": "Auvers-sur-Oise",
+    "answer3": "Saint-Rémy-de-Provence",
+    "answer4": "Paris"
+  },
+  {
+    "question": "¿Qué libro sobre la vida de Van Gogh fue escrito por Steven W. Naifeh y Gregory White Smith?",
+    "correct_answer": "Van Gogh: The Life",
+    "answer2": "La vida de Vincent van Gogh",
+    "answer3": "El arte de la noche estrellada",
+    "answer4": "Biografía de un artista"
+  },
+  {
+    "question": "¿Dónde se encuentra la casa de Van Gogh en Arlés?",
+    "correct_answer": "La Maison Jaune",
+    "answer2": "El Museo de Arte Moderno",
+    "answer3": "La Iglesia de Saint-Trophime",
+    "answer4": "La Plaza del Forum"
+  },
+  {
+    "question": "¿Dónde se encuentra la ciudad donde Van Gogh se refugió en busca de salud?",
+    "correct_answer": "Saint-Rémy",
+    "answer2": "Auvers-sur-Oise",
+    "answer3": "Arles",
+    "answer4": "Lyon"
+  },
+  {
+    "question": "¿Cuál es el nombre de la obra de arte que representa una cama con un hombre durmiendo?",
+    "correct_answer": "El sueño",
+    "answer2": "La rendición de Breda",
+    "answer3": "Las Meninas",
+    "answer4": "El café de noche"
+  },
+  {
+    "question": "¿Cuántas pinturas atribuidas a Van Gogh se cree que son falsas?",
+    "correct_answer": "45",
+    "answer2": "21",
+    "answer3": "76",
+    "answer4": "100"
+  },
+  {
+    "question": "¿En qué país nació Van Gogh?",
+    "correct_answer": "Países Bajos",
+    "answer2": "Francia",
+    "answer3": "Alemania",
+    "answer4": "Belgica"
+  },
+  {
+    "question": "¿Cuál fue el nombre de la esposa de Van Gogh?",
+    "correct_answer": "Jo Bonger",
+    "answer2": "Sofia Tolstoy",
+    "answer3": "Emma Darwin",
+    "answer4": "Marie Curie"
+  },
+  {
+    "question": "¿Quién escribió una biografía sobre la vida y obra de Van Gogh?",
+    "correct_answer": "Steven Naifeh y Gregory Smith",
+    "answer2": "Ronald Pickvance",
+    "answer3": "Alfred Nemeczek",
+    "answer4": "Isabella H. Perry"
+  }
+]

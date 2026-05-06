@@ -1,0 +1,72 @@
+[
+  {
+    "question": "¿Cuál fue el lugar donde Van Gogh pasó su infancia?",
+    "correct_answer": "Groot-Zundert",
+    "answer2": "Zurich",
+    "answer3": "París",
+    "answer4": "Amsterdam"
+  },
+  {
+    "question": "¿Qué relación tiene la obra 'La noche estrellada' con el período de vida de Van Gogh?",
+    "correct_answer": "Fue pintada en el hospital Saint-Rémy, donde se encontraba internado",
+    "answer2": "Fue una de sus primeras obras",
+    "answer3": "Se inspiró en la obra de Monet",
+    "answer4": "Fue un regalo para su amigo Gauguin"
+  },
+  {
+    "question": "¿A qué ciudad se mudó Van Gogh en 1888?",
+    "correct_answer": ",Arles,",
+    "answer2": "París",
+    "answer3": "Múnich",
+    "answer4": "Roma"
+  },
+  {
+    "question": "¿Cuál es el nombre del museo donde se encuentra la mayoría de las obras de Van Gogh?",
+    "correct_answer": ",Museo Metropolitano,",
+    "answer2": "Museo Louvre",
+    "answer3": "Museo Prado",
+    "answer4": "Museo Puskin"
+  },
+  {
+    "question": "¿Qué movimiento artístico se caracterizó por la búsqueda de emociones y sentimientos?",
+    "correct_answer": ",Postimpresionismo,",
+    "answer2": "Impresionismo",
+    "answer3": "Cubismo",
+    "answer4": "Barroco"
+  },
+  {
+    "question": "¿Qué tipo de enfermedad fue diagnosticada a Van Gogh durante su vida?",
+    "correct_answer": ",La sífilis,",
+    "answer2": "El cáncer",
+    "answer3": "La tuberculosis",
+    "answer4": "La epilepsia"
+  },
+  {
+    "question": "¿Cuál es el título de una de sus obras más famosas, creada en 1889?",
+    "correct_answer": "La noche estrellada",
+    "answer2": "El café de la noche",
+    "answer3": "La gritería",
+    "answer4": "El río"
+  },
+  {
+    "question": "¿A qué país se le atribuye el origen de Van Gogh?",
+    "correct_answer": "Países Bajos",
+    "answer2": "Francia",
+    "answer3": "Alemania",
+    "answer4": "Bélgica"
+  },
+  {
+    "question": "¿Cuál fue el lugar donde Van Gogh pasó sus últimos días?",
+    "correct_answer": "Auvers-sur-Oise",
+    "answer2": "Arles",
+    "answer3": "París",
+    "answer4": "Londres"
+  },
+  {
+    "question": "¿Cuál es uno de los lugares donde pintó la obra 'La noche estrellada'?",
+    "correct_answer": "Arles",
+    "answer2": "Auvers-sur-Oise",
+    "answer3": "Saint-Rémy",
+    "answer4": "París"
+  }
+]
