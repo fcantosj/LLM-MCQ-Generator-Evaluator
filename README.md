@@ -39,7 +39,6 @@ museum-mcq/
 │   └── artists.py             # Pydantic models (Question, Artist enum)
 ├── analysis/
 │   ├── three_way_anova.py     # Three-factor ANOVA (level × methodology × prompt)
-│   ├── per_config_stats.py    # Per-configuration Kruskal-Wallis, Dunn + Spearman
 │   └── plots.py               # Heatmap and boxplot figures
 ├── main.py                    # CLI entry point
 ├── requirements.txt
