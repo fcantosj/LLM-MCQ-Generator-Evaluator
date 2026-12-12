@@ -1,0 +1,5 @@
+factor,F,p_value,significant_at_0.05
+level,141.8485,0.0,True
+methodology,1.951,0.142621,False
+prompt_type,2.6747,0.069371,False
+methodology × prompt_type,1.1406,0.335831,False

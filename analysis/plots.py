@@ -252,7 +252,7 @@ def plot_heatmap(summary_df, output_path="ordering_heatmap.png"):
 def plot_selected_boxplots(raw_df, output_path="ordering_boxplots.png"):
     selected_configs = [
         ("Role-based", "Hybrid", "RB-HY (best)"),
-        ("Role-based", "Bloom", "RB-SE (partial separation)"),
+        ("Role-based", "Bloom", "RB-BL (partial separation)"),
         ("Few-shot", "Bloom", "FS-BL (failure case)"),
     ]
 
@@ -289,7 +289,7 @@ def plot_selected_boxplots(raw_df, output_path="ordering_boxplots.png"):
 
 summary_df = build_summary_df()
 print(summary_df)
-
+OUTPUT_DIR = Path("images")
 OUTPUT_DIR.mkdir(exist_ok=True)
 plot_heatmap(summary_df, str(OUTPUT_DIR / "ordering_heatmap.png"))
 

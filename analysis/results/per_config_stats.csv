@@ -1,0 +1,46 @@
+prompt_type,methodology,test,statistic,p_value,significant,rho,strength,n
+role-based,bloom,Kruskal-Wallis,33.3973,0.0,True,,,
+role-based,bloom,Dunn - easy_vs_medium,,0.125889,False,,,
+role-based,bloom,Dunn - easy_vs_hard,,0.0,True,,,
+role-based,bloom,Dunn - medium_vs_hard,,0.021926,True,,,
+role-based,bloom,Spearman ρ,,0.0,True,0.5645,strong,105.0
+role-based,hybrid,Kruskal-Wallis,56.295,0.0,True,,,
+role-based,hybrid,Dunn - easy_vs_medium,,3.7e-05,True,,,
+role-based,hybrid,Dunn - easy_vs_hard,,0.0,True,,,
+role-based,hybrid,Dunn - medium_vs_hard,,0.014993,True,,,
+role-based,hybrid,Spearman ρ,,0.0,True,0.6833,strong,120.0
+role-based,semantic,Kruskal-Wallis,34.755,0.0,True,,,
+role-based,semantic,Dunn - easy_vs_medium,,0.004292,True,,,
+role-based,semantic,Dunn - easy_vs_hard,,0.0,True,,,
+role-based,semantic,Dunn - medium_vs_hard,,0.014522,True,,,
+role-based,semantic,Spearman ρ,,0.0,True,0.5391,strong,120.0
+few-shot,bloom,Kruskal-Wallis,5.7404,0.056687,False,,,
+few-shot,bloom,Dunn - easy_vs_medium,,0.412289,False,,,
+few-shot,bloom,Dunn - easy_vs_hard,,0.057715,False,,,
+few-shot,bloom,Dunn - medium_vs_hard,,1.0,False,,,
+few-shot,bloom,Spearman ρ,,0.018626,True,0.2094,weak,126.0
+few-shot,hybrid,Kruskal-Wallis,16.9921,0.000204,True,,,
+few-shot,hybrid,Dunn - easy_vs_medium,,0.426479,False,,,
+few-shot,hybrid,Dunn - easy_vs_hard,,0.000142,True,,,
+few-shot,hybrid,Dunn - medium_vs_hard,,0.012161,True,,,
+few-shot,hybrid,Spearman ρ,,3.6e-05,True,0.3813,moderate,111.0
+few-shot,semantic,Kruskal-Wallis,17.9112,0.000129,True,,,
+few-shot,semantic,Dunn - easy_vs_medium,,0.165929,False,,,
+few-shot,semantic,Dunn - easy_vs_hard,,7.6e-05,True,,,
+few-shot,semantic,Dunn - medium_vs_hard,,0.027646,True,,,
+few-shot,semantic,Spearman ρ,,1.5e-05,True,0.356,moderate,141.0
+hybrid,bloom,Kruskal-Wallis,31.5718,0.0,True,,,
+hybrid,bloom,Dunn - easy_vs_medium,,0.704064,False,,,
+hybrid,bloom,Dunn - easy_vs_hard,,0.0,True,,,
+hybrid,bloom,Dunn - medium_vs_hard,,0.001722,True,,,
+hybrid,bloom,Spearman ρ,,0.0,True,0.4828,moderate,126.0
+hybrid,hybrid,Kruskal-Wallis,25.8945,2e-06,True,,,
+hybrid,hybrid,Dunn - easy_vs_medium,,0.002253,True,,,
+hybrid,hybrid,Dunn - easy_vs_hard,,2e-06,True,,,
+hybrid,hybrid,Dunn - medium_vs_hard,,0.51432,False,,,
+hybrid,hybrid,Spearman ρ,,0.0,True,0.4346,moderate,132.0
+hybrid,semantic,Kruskal-Wallis,40.4772,0.0,True,,,
+hybrid,semantic,Dunn - easy_vs_medium,,0.240497,False,,,
+hybrid,semantic,Dunn - easy_vs_hard,,0.0,True,,,
+hybrid,semantic,Dunn - medium_vs_hard,,0.000218,True,,,
+hybrid,semantic,Spearman ρ,,0.0,True,0.5354,strong,141.0
